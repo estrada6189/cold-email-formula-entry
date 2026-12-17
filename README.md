@@ -10,30 +10,30 @@
 SUBJECTS (pick 1):
 1. {{first_name}}, quick idea for {{company}}
 2. {{company}} + {{pain}}?
-3. Saw {{specific_trigger}} — worth a look?
+3. Saw {{specific_trigger}} at {{company}}
 4. Cut {{pain}} at {{company}}?
 5. {{proof_metric}} for {{company}}?
 
-FILL FAST: trigger = hire, launch, funding, post; proof = "X cut Y by Z% in 30 days".
+FILL FAST: trigger = hire/launch/funding/post; proof = "X cut Y by Z% in 30 days".
 
 Hi {{first_name}},
 
-Saw {{specific_trigger}} at {{company}} — congrats. Teams at that stage usually hit {{pain}}, and it quietly costs time weekly.
+Saw {{specific_trigger}} at {{company}} — congrats. Teams at that stage usually hit {{pain}}, costing {{cost_of_pain}} a week.
 
-{{product}} helps teams {{outcome}} without {{common_cost}}. {{proof}}. It works alongside {{current_tool}} — no rip-and-replace.
+{{product}} helps teams {{outcome}} without {{common_cost}}. {{proof}}. Works alongside {{current_tool}} — no rip-and-replace.
 
-Worth a look? Reply "send" and I'll share a 2-min demo and pricing for {{company}} — no call needed.
+Reply "send" and I'll share a 2-min demo + pricing for {{company}} — no call needed.
 
 — {{sender_name}}, {{sender_title}}
 
 FOLLOW-UP 1 (day 3):
-Hi {{first_name}}, floating this up. If {{pain}} isn't a priority, reply "no" and I'll close the loop. If it is, want the demo?
+Hi {{first_name}}, one thing teams miss: {{quick_tip}}. Want the 2-min demo? Reply "send" — or "no" and I'll close the loop.
 
 FOLLOW-UP 2 (day 7):
-Hi {{first_name}}, I'll assume {{pain}} is handled and close this out. If it resurfaces, reply "send" anytime.
+Hi {{first_name}}, I'll assume {{pain}} is handled and close this out. If it resurfaces, reply "send".
 ```
 
-Verified character count: 993 characters (including newlines), within the 1–1000 gate.
+Verified character count: 958 characters (including newlines), within the 1–1000 gate.
 
 ## Explanation
 
@@ -41,9 +41,9 @@ How the formula meets each judge criterion, in order:
 
 1. **Complete, reusable formula.** It contains every required piece in one copy-paste block: five subject-line variants, a personalized opener, a short body, one call to action, and follow-up messages. Every product-specific slot is a placeholder, so the same text works for any product or market.
 2. **Subject lines.** The five variants are distinct angles — personal ("quick idea for {{company}}"), pain ("{{company}} + {{pain}}?"), trigger-based ("Saw {{specific_trigger}}"), outcome ("Cut {{pain}}…"), and proof ("{{proof_metric}} for {{company}}?"). Each is short enough to read whole on a phone, names the prospect or the pain, and earns the open with relevance rather than vague clickbait.
-3. **Personalized opener.** Two sentences built on `{{specific_trigger}}` and `{{company}}`, with a "FILL FAST" line that tells the rep exactly what counts as a trigger and how to phrase proof, so tailoring takes seconds.
+3. **Personalized opener.** Two sentences built on `{{specific_trigger}}` and `{{company}}`, with the pain priced in a `{{cost_of_pain}}` slot and a "FILL FAST" line that tells the rep exactly what counts as a trigger and how to phrase proof, so tailoring takes seconds.
 4. **Call to action.** A single, low-friction ask: reply "send" to get a 2-minute demo and pricing, explicitly with no call required. The reader knows exactly what to do and what they get.
-5. **Follow-up and copy-paste readiness.** Two short follow-ups (a day-3 bump with an easy "no" exit, and a day-7 breakup that reopens the door) reuse the same placeholders, use plain jargon-free wording, and carry over to any product.
+5. **Follow-up and copy-paste readiness.** Two short follow-ups — a value-led day-3 message that adds a `{{quick_tip}}` instead of a bare bump (with an easy "no" exit), and a day-7 breakup that reopens the door — reuse the same placeholders, use plain jargon-free wording, and carry over to any product.
 
 ## How it works
 

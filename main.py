@@ -3,27 +3,27 @@ import os
 FORMULA = """SUBJECTS (pick 1):
 1. {{first_name}}, quick idea for {{company}}
 2. {{company}} + {{pain}}?
-3. Saw {{specific_trigger}} — worth a look?
+3. Saw {{specific_trigger}} at {{company}}
 4. Cut {{pain}} at {{company}}?
 5. {{proof_metric}} for {{company}}?
 
-FILL FAST: trigger = hire, launch, funding, post; proof = "X cut Y by Z% in 30 days".
+FILL FAST: trigger = hire/launch/funding/post; proof = "X cut Y by Z% in 30 days".
 
 Hi {{first_name}},
 
-Saw {{specific_trigger}} at {{company}} — congrats. Teams at that stage usually hit {{pain}}, and it quietly costs time weekly.
+Saw {{specific_trigger}} at {{company}} — congrats. Teams at that stage usually hit {{pain}}, costing {{cost_of_pain}} a week.
 
-{{product}} helps teams {{outcome}} without {{common_cost}}. {{proof}}. It works alongside {{current_tool}} — no rip-and-replace.
+{{product}} helps teams {{outcome}} without {{common_cost}}. {{proof}}. Works alongside {{current_tool}} — no rip-and-replace.
 
-Worth a look? Reply "send" and I'll share a 2-min demo and pricing for {{company}} — no call needed.
+Reply "send" and I'll share a 2-min demo + pricing for {{company}} — no call needed.
 
 — {{sender_name}}, {{sender_title}}
 
 FOLLOW-UP 1 (day 3):
-Hi {{first_name}}, floating this up. If {{pain}} isn't a priority, reply "no" and I'll close the loop. If it is, want the demo?
+Hi {{first_name}}, one thing teams miss: {{quick_tip}}. Want the 2-min demo? Reply "send" — or "no" and I'll close the loop.
 
 FOLLOW-UP 2 (day 7):
-Hi {{first_name}}, I'll assume {{pain}} is handled and close this out. If it resurfaces, reply "send" anytime."""
+Hi {{first_name}}, I'll assume {{pain}} is handled and close this out. If it resurfaces, reply "send"."""
 
 
 def main() -> None:
